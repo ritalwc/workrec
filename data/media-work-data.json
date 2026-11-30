@@ -50,8 +50,8 @@
         "platform": "Pixel",
         "title": "Avengers 4",
         "income": 8500,
-        "status": "未出invoice",
-        "estPayoutMonth": "",
+        "status": "等收",
+        "estPayoutMonth": "2月",
         "checkInvoiceMonth": ""
       },
       {
@@ -59,8 +59,8 @@
         "platform": "Pixel",
         "title": "Jumuji",
         "income": 8000,
-        "status": "未出invoice",
-        "estPayoutMonth": "",
+        "status": "等收",
+        "estPayoutMonth": "12月",
         "checkInvoiceMonth": ""
       },
       {
@@ -426,5 +426,5 @@
     "03_next": [],
     "04_next": []
   },
-  "lastUpdated": "2026-11-27T06:50:09.463Z"
+  "lastUpdated": "2026-11-30T08:08:27.529Z"
 }
