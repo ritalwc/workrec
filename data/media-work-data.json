@@ -68,8 +68,8 @@
         "platform": "Deluxe",
         "title": "DUNE 3",
         "income": 7500,
-        "status": "未出invoice",
-        "estPayoutMonth": "",
+        "status": "等收",
+        "estPayoutMonth": "1月",
         "checkInvoiceMonth": "12月"
       }
     ],
@@ -426,5 +426,5 @@
     "03_next": [],
     "04_next": []
   },
-  "lastUpdated": "2026-12-02T06:20:47.534Z"
+  "lastUpdated": "2026-12-05T00:28:29.291Z"
 }
