@@ -420,6 +420,15 @@
         "status": "進行中",
         "estPayoutMonth": "",
         "checkInvoiceMonth": ""
+      },
+      {
+        "company": "WB",
+        "platform": "MPS",
+        "title": "Remain",
+        "income": 7500,
+        "status": "進行中",
+        "estPayoutMonth": "",
+        "checkInvoiceMonth": ""
       }
     ],
     "02_next": [
@@ -436,5 +445,5 @@
     "03_next": [],
     "04_next": []
   },
-  "lastUpdated": "2026-12-07T09:43:21.304Z"
+  "lastUpdated": "2026-12-07T13:35:55.332Z"
 }
