@@ -223,6 +223,27 @@
       "title": "THE EXORCIST: MARTYRS",
       "releaseDate": "2027-03-11",
       "deadline": "2026-12-17"
+    },
+    {
+      "id": "id_1796636650953_e59j",
+      "company": "Uni",
+      "title": "Cocomelon OV",
+      "releaseDate": "2027-02-18",
+      "deadline": "2027-01-05"
+    },
+    {
+      "id": "id_1796636684227_m1yk",
+      "company": "Uni",
+      "title": "Cocomelon DV",
+      "releaseDate": "2027-02-18",
+      "deadline": "2027-01-18"
+    },
+    {
+      "id": "id_1796650265347_bhm3",
+      "company": "WB",
+      "title": "Remain",
+      "releaseDate": "",
+      "deadline": "2027-01-01"
     }
   ],
   "companies": [
@@ -231,5 +252,5 @@
     "WB",
     "Sony"
   ],
-  "lastUpdated": "2026-11-27T04:35:25.056Z"
+  "lastUpdated": "2026-12-07T13:34:34.875Z"
 }
