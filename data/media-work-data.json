@@ -39,7 +39,7 @@
         "platform": "Eikon Meta",
         "title": "cat in hat",
         "income": 7500,
-        "status": "等收",
+        "status": "已收",
         "estPayoutMonth": "12月",
         "checkInvoiceMonth": ""
       }
@@ -445,5 +445,5 @@
     "03_next": [],
     "04_next": []
   },
-  "lastUpdated": "2026-12-09T12:15:19.846Z"
+  "lastUpdated": "2026-12-10T00:16:00.191Z"
 }
