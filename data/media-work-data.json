@@ -361,7 +361,7 @@
         "platform": "Pixel",
         "title": "Violent Night 2",
         "income": 7500,
-        "status": "等收",
+        "status": "已收",
         "estPayoutMonth": "12月",
         "checkInvoiceMonth": ""
       },
@@ -388,7 +388,7 @@
         "platform": "Pixel",
         "title": "Sense and Sensibility",
         "income": 7500,
-        "status": "等收",
+        "status": "已收",
         "estPayoutMonth": "12月",
         "checkInvoiceMonth": ""
       },
@@ -397,7 +397,7 @@
         "platform": "Deluxe",
         "title": "Other Mommy",
         "income": 7500,
-        "status": "等收",
+        "status": "已收",
         "estPayoutMonth": "12月",
         "checkInvoiceMonth": ""
       },
@@ -445,5 +445,5 @@
     "03_next": [],
     "04_next": []
   },
-  "lastUpdated": "2026-12-10T00:16:47.688Z"
+  "lastUpdated": "2026-12-10T06:12:35.286Z"
 }
