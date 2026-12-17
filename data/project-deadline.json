@@ -244,6 +244,13 @@
       "title": "Remain",
       "releaseDate": "",
       "deadline": "2027-01-01"
+    },
+    {
+      "id": "id_1797466287038_65s7",
+      "company": "WB",
+      "title": "The Revenge of La Llorona",
+      "releaseDate": "2027-02-25",
+      "deadline": "2027-01-14"
     }
   ],
   "companies": [
@@ -252,5 +259,5 @@
     "WB",
     "Sony"
   ],
-  "lastUpdated": "2026-12-07T13:34:34.875Z"
+  "lastUpdated": "2026-12-17T00:11:38.193Z"
 }
