@@ -429,6 +429,15 @@
         "status": "進行中",
         "estPayoutMonth": "",
         "checkInvoiceMonth": ""
+      },
+      {
+        "company": "WB",
+        "platform": "Deluxe",
+        "title": "The Revenge of La Llorona",
+        "income": 7500,
+        "status": "進行中",
+        "estPayoutMonth": "",
+        "checkInvoiceMonth": ""
       }
     ],
     "02_next": [
@@ -445,5 +454,5 @@
     "03_next": [],
     "04_next": []
   },
-  "lastUpdated": "2026-12-10T06:12:35.286Z"
+  "lastUpdated": "2026-12-17T00:12:31.696Z"
 }
