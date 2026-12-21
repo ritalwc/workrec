@@ -438,6 +438,15 @@
         "status": "進行中",
         "estPayoutMonth": "",
         "checkInvoiceMonth": ""
+      },
+      {
+        "company": "Uni",
+        "platform": "Deluxe",
+        "title": "TWICE",
+        "income": 7500,
+        "status": "進行中",
+        "estPayoutMonth": "",
+        "checkInvoiceMonth": ""
       }
     ],
     "02_next": [
@@ -454,5 +463,5 @@
     "03_next": [],
     "04_next": []
   },
-  "lastUpdated": "2026-12-17T00:12:31.696Z"
+  "lastUpdated": "2026-12-21T06:55:08.790Z"
 }
