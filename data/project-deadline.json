@@ -251,6 +251,13 @@
       "title": "The Revenge of La Llorona",
       "releaseDate": "2027-02-25",
       "deadline": "2027-01-14"
+    },
+    {
+      "id": "id_1797836033713_6koj",
+      "company": "Uni",
+      "title": "TWICE",
+      "releaseDate": "2027-02-04",
+      "deadline": "2027-01-08"
     }
   ],
   "companies": [
@@ -259,5 +266,5 @@
     "WB",
     "Sony"
   ],
-  "lastUpdated": "2026-12-17T00:11:38.193Z"
+  "lastUpdated": "2026-12-21T06:54:28.383Z"
 }
