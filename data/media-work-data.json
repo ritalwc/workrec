@@ -447,6 +447,15 @@
         "status": "進行中",
         "estPayoutMonth": "",
         "checkInvoiceMonth": ""
+      },
+      {
+        "company": "Disney",
+        "platform": "Pixel",
+        "title": "ICE AGE",
+        "income": 12500,
+        "status": "進行中",
+        "estPayoutMonth": "",
+        "checkInvoiceMonth": ""
       }
     ],
     "02_next": [
@@ -463,5 +472,5 @@
     "03_next": [],
     "04_next": []
   },
-  "lastUpdated": "2026-12-21T06:55:08.790Z"
+  "lastUpdated": "2026-12-22T14:35:10.649Z"
 }
